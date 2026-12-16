@@ -42,4 +42,4 @@ Allow: /
 User-agent: YouBot
 Allow: /
 
-Sitemap: https://hurshmehta.com/sitemap.xml
+Sitemap: https://paramountlifegroup.com/sitemap.xml
