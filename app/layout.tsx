@@ -2,30 +2,33 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://hurshmehta.com"),
-  title: "Join Hursh Mehta's Life Insurance Sales Team | Get Licensed, Get Leads, Work Remote",
+  metadataBase: new URL("https://paramountlifegroup.com"),
+  title:
+    "Paramount Life Group | Life Insurance Agency: Final Expense, Mortgage Protection, IUL, Term, Whole Life, Annuities",
   description:
-    "Join Hursh Mehta's life insurance sales team. No experience needed. We cover your $200 pre-licensing course, pay for your leads, and mentor you 1-on-1. 100% remote. Apply in 2 minutes.",
+    "Paramount Life Group is a life insurance agency helping families with final expense, mortgage protection, indexed universal life (IUL), term life, whole life, and annuities. Licensed agents, a simple three step process, and many plans that need no medical exam.",
   keywords: [
-    "how to become a life insurance agent",
+    "life insurance agency",
+    "final expense insurance",
+    "mortgage protection insurance",
+    "indexed universal life",
+    "IUL",
+    "term life insurance",
+    "whole life insurance",
+    "annuities",
+    "Paramount Life Group",
     "join a life insurance team",
     "life insurance agent jobs",
-    "sell life insurance",
-    "life insurance sales team",
-    "get licensed life insurance",
-    "life insurance agent no experience",
-    "remote life insurance agent",
-    "Hursh Mehta",
   ],
   alternates: {
-    canonical: "https://hurshmehta.com",
+    canonical: "https://paramountlifegroup.com",
   },
   openGraph: {
-    title: "Join Hursh Mehta's Life Insurance Sales Team",
+    title: "Paramount Life Group | Life Insurance Agency",
     description:
-      "No experience needed. We cover your $200 pre-licensing course, pay for your leads, and mentor you 1-on-1. 100% remote. Apply in 2 minutes.",
-    url: "https://hurshmehta.com",
-    siteName: "Hursh Mehta",
+      "Final expense, mortgage protection, IUL, term life, whole life, and annuities. Licensed agents and a simple three step process.",
+    url: "https://paramountlifegroup.com",
+    siteName: "Paramount Life Group",
     type: "website",
   },
   robots: {
@@ -35,17 +38,16 @@ export const metadata: Metadata = {
 };
 
 // Structured data so AI search and search engines can cite the site:
-// the team as an organization, the FAQ, and the site itself.
+// the agency as an organization, the careers FAQ, and the site itself.
 const JSON_LD = {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "Organization",
-      name: "Hursh Mehta",
-      alternateName: "Hursh Mehta Life Insurance Team",
-      url: "https://hurshmehta.com",
+      name: "Paramount Life Group",
+      url: "https://paramountlifegroup.com",
       description:
-        "Life insurance sales team in California. New agents need no experience. The team covers the $200 pre-licensing course, pays for leads, and mentors agents 1-on-1. 100% remote.",
+        "Paramount Life Group is a life insurance agency. It helps families with final expense, mortgage protection, indexed universal life (IUL), term life, whole life, and annuities, and it recruits and trains life insurance agents. New agents need no experience. The team covers the $200 pre-licensing course, pays for leads, and mentors agents 1-on-1. 100% remote.",
       founder: {
         "@type": "Person",
         name: "Hursh Mehta",
@@ -59,8 +61,8 @@ const JSON_LD = {
     },
     {
       "@type": "WebSite",
-      name: "Hursh Mehta",
-      url: "https://hurshmehta.com",
+      name: "Paramount Life Group",
+      url: "https://paramountlifegroup.com",
     },
     {
       "@type": "FAQPage",
